@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="calculator" role="application" aria-label="Simple calculator">
+    <input type="text" id="display" class="display" value="0" readonly aria-live="polite" />
+    <div class="buttons">
+      <button class="btn control" data-action="clear">C</button>
+      <button class="btn control" data-action="backspace">←</button>
+      <button class="btn operator" data-value="(" data-display="(">(</button>
+      <button class="btn operator" data-value=")" data-display=")">)</button>
+
+      <button class="btn digit" data-value="7" data-display="7">7</button>
+      <button class="btn digit" data-value="8" data-display="8">8</button>
+      <button class="btn digit" data-value="9" data-display="9">9</button>
+      <button class="btn operator" data-value="/" data-display="÷">÷</button>
+
+      <button class="btn digit" data-value="4" data-display="4">4</button>
+      <button class="btn digit" data-value="5" data-display="5">5</button>
+      <button class="btn digit" data-value="6" data-display="6">6</button>
+      <button class="btn operator" data-value="*" data-display="×">×</button>
+
+      <button class="btn digit" data-value="1" data-display="1">1</button>
+      <button class="btn digit" data-value="2" data-display="2">2</button>
+      <button class="btn digit" data-value="3" data-display="3">3</button>
+      <button class="btn operator" data-value="-" data-display="-">−</button>
+
+      <button class="btn digit zero" data-value="0" data-display="0">0</button>
+      <button class="btn digit" data-value="." data-display=".">.</button>
+      <button class="btn action equals" data-action="equals">=</button>
+      <button class="btn operator" data-value="+" data-display="+">+</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
